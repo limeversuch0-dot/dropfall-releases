@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#081120" />
+    <meta name="description" content="Dropfall - an original PC island battle game. Drop from the cargo airship, loot, build and survive against bots. Plays offline." />
+    <title>Dropfall</title>
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <style>html,body{background:#081120;width:100%;height:100%;margin:0;padding:0;overflow:hidden}#app{position:fixed;inset:0}#game-canvas{outline:none;width:100%;height:100%;display:block;position:fixed;inset:0}#ui-root{z-index:10;pointer-events:none;position:fixed;inset:0}#boot-screen{z-index:100;color:#eef6ff;opacity:1;background:linear-gradient(#070d24 0%,#101a44 26%,#2a2460 46%,#6a2f6e 62%,#c44f4c 78%,#f08a45 90%,#ffc46b 100%);flex-direction:column;font-family:Bahnschrift,DIN Alternate,Roboto Condensed,Arial Narrow,Segoe UI,system-ui,sans-serif;transition:opacity .5s;display:flex;position:fixed;inset:0;overflow:hidden}#boot-screen.done{opacity:0;pointer-events:none}.boot-sun{filter:blur(2px);background:radial-gradient(circle,#ffe2a0f2 0%,#ffaa508c 30%,#ff783c2e 55%,#ff783c00 72%);border-radius:50%;width:46vmin;height:46vmin;animation:7s ease-in-out infinite bootSun;position:absolute;bottom:16%;left:8%}.boot-storm{filter:blur(5px);opacity:.9;background:repeating-conic-gradient(#bea0ff57 0deg 11deg,#7850dc0a 11deg 24deg,#5a3cbe38 24deg 32deg,#5a3cbe00 32deg 44deg);border-radius:50%;width:78vmin;height:78vmin;animation:38s linear infinite bootSpin;position:absolute;top:-10vmin;right:-6vmin;-webkit-mask-image:radial-gradient(circle,#0000 0 24%,#000 40%,#000000bf 62%,#0000 74%);mask-image:radial-gradient(circle,#0000 0 24%,#000 40%,#000000bf 62%,#0000 74%)}.boot-clouds{pointer-events:none;opacity:.75;filter:blur(14px);position:absolute;inset:-12% -30%}.boot-clouds.c1{background-image:radial-gradient(34% 22% at 18% 58%,#ffc49680 0%,#ffc49600 70%),radial-gradient(30% 18% at 48% 44%,#c8a0e66b 0%,#c8a0e600 70%),radial-gradient(38% 20% at 80% 36%,#aa96ff57 0%,#aa96ff00 70%);animation:68s linear infinite bootDrift}.boot-clouds.c2{opacity:.55;filter:blur(18px);background-image:radial-gradient(40% 16% at 30% 72%,#ff966e61 0%,#ff966e00 70%),radial-gradient(30% 14% at 68% 62%,#ffd6aa4d 0%,#ffd6aa00 70%);animation:104s linear infinite reverse bootDrift}.boot-island{width:100%;height:34vh;display:block;position:absolute;bottom:0;left:0;right:0}.boot-sparks{pointer-events:none;position:absolute;inset:0;overflow:hidden}.boot-sparks i{opacity:0;background:#ffd58a;border-radius:50%;width:4px;height:4px;animation:7s linear infinite bootSpark;position:absolute;bottom:-12px;box-shadow:0 0 10px 2px #ffaa50bf}.boot-sparks i:first-child{animation-delay:.2s;left:8%}.boot-sparks i:nth-child(2){animation-duration:8.6s;animation-delay:2.1s;left:19%}.boot-sparks i:nth-child(3){animation-delay:4.4s;left:31%}.boot-sparks i:nth-child(4){animation-duration:9.4s;animation-delay:1.3s;left:42%}.boot-sparks i:nth-child(5){animation-delay:3.2s;left:55%}.boot-sparks i:nth-child(6){animation-duration:8s;animation-delay:5.6s;left:64%}.boot-sparks i:nth-child(7){animation-delay:.9s;left:73%}.boot-sparks i:nth-child(8){animation-duration:9.8s;animation-delay:2.8s;left:84%}.boot-sparks i:nth-child(9){animation-delay:4.1s;left:91%}.boot-top{z-index:3;align-items:center;gap:14px;padding:clamp(14px,3vh,30px) clamp(18px,4vw,54px);display:flex;position:relative}.boot-badge{color:#1b1206;letter-spacing:.2em;background:linear-gradient(135deg,#ffc45f,#ff8a2a);border-radius:4px;padding:4px 11px;font-size:clamp(10px,1.5vh,12.5px);font-weight:900;display:inline-block;transform:skew(-8deg);box-shadow:0 4px 16px #ff8c2859}.boot-season{letter-spacing:.32em;color:#ebf0ffd1;text-transform:uppercase;text-shadow:0 2px 10px #00000080;font-size:clamp(10px,1.5vh,12px);font-weight:700}.boot-main{z-index:3;flex-direction:column;flex:auto;justify-content:center;margin-top:-2vh;padding:0 clamp(20px,6vw,96px);display:flex;position:relative}.boot-kicker{letter-spacing:.42em;color:#8ff3e7;text-transform:uppercase;text-shadow:0 2px 14px #0000008c;margin-bottom:clamp(6px,1.2vh,14px);font-size:clamp(11px,1.9vh,15px);font-weight:800}.boot-logo{align-items:center;gap:clamp(12px,2vw,28px);display:flex}.boot-mark{color:#1a1004;letter-spacing:-.02em;background:linear-gradient(145deg,#ffd27a,#ff9a2e 58%,#e06212);border-radius:clamp(12px,2.2vh,24px);flex:none;place-items:center;width:clamp(54px,11vh,118px);height:clamp(54px,11vh,118px);font-size:clamp(24px,5vh,52px);font-weight:900;display:grid;transform:skew(-5deg)rotate(-2deg);box-shadow:0 14px 44px #ff821e80,inset 0 2px #ffffff80}.boot-logo h1{letter-spacing:.01em;background:linear-gradient(#fff 0%,#fff1d2 34%,#ffc46b 64%,#ff8a2a 100%);color:#0000;filter:drop-shadow(0 8px #140c288c)drop-shadow(0 18px 40px #0000008c);-webkit-background-clip:text;background-clip:text;margin:0;font-size:clamp(58px,15.5vh,164px);font-weight:900;line-height:.84}.boot-tag{letter-spacing:.4em;color:#ffe9c9;text-transform:uppercase;text-shadow:0 3px 16px #0009;margin-top:clamp(8px,1.6vh,18px);font-size:clamp(11px,1.9vh,17px);font-weight:800}.boot-bottom{z-index:4;padding:clamp(24px, 5vh, 58px) clamp(18px, 4vw, 54px) max(18px, env(safe-area-inset-bottom));background:linear-gradient(#050a1600 0%,#050a16bd 42%,#050a16f0 100%);flex-direction:column;gap:clamp(7px,1.4vh,12px);display:flex;position:relative}.boot-tip-row{align-items:center;gap:12px;min-height:22px;display:flex}.boot-tip-label{color:#ffd58a;letter-spacing:.22em;background:#ffc45f29;border:1px solid #ffc45f80;border-radius:4px;flex:none;padding:3px 9px;font-size:10.5px;font-weight:900}#boot-tip{color:#f2e9db;letter-spacing:.02em;flex:auto;font-family:Segoe UI,system-ui,sans-serif;font-size:clamp(12px,1.9vh,15.5px);transition:opacity .25s}#boot-tip.fade{opacity:0}.boot-tip-count{color:#d2e0f099;letter-spacing:.16em;flex:none;font-size:11px}.boot-progress-row{align-items:center;gap:16px;display:flex}.boot-bar{background:#0000008c;border:1px solid #ffffff3d;border-radius:7px;flex:auto;height:clamp(9px,1.7vh,13px);position:relative;overflow:hidden;box-shadow:inset 0 2px 6px #0009}#boot-bar-fill{background:linear-gradient(90deg,#2dd4bf 0%,#7ff0e2 26%,#ffc857 64%,#ff8a2a 100%);border-radius:6px;width:0%;height:100%;transition:width .22s;position:relative;overflow:hidden;box-shadow:0 0 18px #ffaa508c}#boot-bar-fill:after{content:"";background:linear-gradient(90deg,#0000,#ffffff8c,#0000);animation:1.7s linear infinite bootShimmer;position:absolute;inset:0;transform:translate(-100%)}#boot-percent{text-align:right;color:#fff;letter-spacing:.03em;text-shadow:0 2px 12px #0009;font-variant-numeric:tabular-nums;flex:none;min-width:68px;font-size:clamp(18px,3.4vh,28px);font-weight:900}.boot-status-row{letter-spacing:.16em;text-transform:uppercase;justify-content:space-between;align-items:center;gap:14px;font-size:clamp(10px,1.5vh,12px);display:flex}#boot-status{color:#cfe0f5;font-weight:700}#boot-status.error{color:#ffb3b3;letter-spacing:.04em;text-transform:none}.boot-offline{color:#7ff0e2;letter-spacing:.2em;white-space:nowrap;font-weight:800}@keyframes bootSpin{to{transform:rotate(360deg)}}@keyframes bootDrift{0%{transform:translate(-8%)}to{transform:translate(8%)}}@keyframes bootSun{0%,to{opacity:.85;transform:scale(1)}50%{opacity:1;transform:scale(1.05)}}@keyframes bootShimmer{to{transform:translate(100%)}}@keyframes bootSpark{0%{opacity:0;transform:translateY(0)scale(1)}12%{opacity:.9}80%{opacity:.5}to{opacity:0;transform:translateY(-72vh)translate(30px)scale(.5)}}@media (max-height:520px){.boot-island{height:26vh}.boot-kicker{margin-bottom:2px}.boot-bottom{gap:6px;padding-top:16px}.boot-top{padding-top:10px;padding-bottom:6px}}@media (prefers-reduced-motion:reduce){.boot-storm,.boot-clouds,.boot-sparks i,.boot-sun,#boot-bar-fill:after{animation:none}}</style>
+    <script type="module" crossorigin src="./assets/index-BqhiwFhU.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-RB04quhu.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas"></canvas>
+      <div id="ui-root"></div>
+
+      <div id="boot-screen">
+        <div class="boot-sun"></div>
+        <div class="boot-clouds c1"></div>
+        <div class="boot-clouds c2"></div>
+        <div class="boot-storm"></div>
+        <div class="boot-sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <svg class="boot-island" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 260 L0 196 C90 176 160 184 230 160 C300 138 360 150 430 132 C500 114 540 96 610 110 C680 124 720 150 800 140 C880 130 930 92 1010 96 C1090 100 1140 132 1210 142 C1290 154 1360 140 1440 158 L1440 260 Z" fill="#0b1330" opacity="0.86"/>
+          <g fill="#0a1026" opacity="0.92">
+            <polygon points="1020,110 1038,64 1056,110"/><polygon points="1052,114 1066,78 1080,114"/><polygon points="1250,150 1264,112 1278,150"/>
+            <rect x="300" y="176" width="46" height="34"/><polygon points="296,178 323,154 350,178"/>
+            <rect x="356" y="188" width="30" height="26"/><polygon points="352,190 371,170 390,190"/>
+            <rect x="770" y="158" width="38" height="44"/><polygon points="764,160 789,132 814,160"/>
+            <rect x="1140" y="156" width="54" height="30"/><polygon points="1134,158 1167,134 1200,158"/>
+            <rect x="810" y="196" width="8" height="40"/><rect x="848" y="196" width="8" height="40"/><rect x="808" y="214" width="50" height="6"/>
+          </g>
+          <path d="M0 260 L0 224 C140 206 260 222 390 204 C540 184 660 208 800 200 C950 192 1080 214 1220 202 C1310 194 1390 206 1440 198 L1440 260 Z" fill="#070c1c"/>
+        </svg>
+        <header class="boot-top">
+          <span class="boot-badge">CHAPTER 01</span>
+          <span class="boot-season">Original Island • Season One</span>
+        </header>
+        <main class="boot-main">
+          <div class="boot-kicker">The island awaits</div>
+          <div class="boot-logo">
+            <div class="boot-mark">DF</div>
+            <h1>DROPFALL</h1>
+          </div>
+          <div class="boot-tag">Drop &nbsp;•&nbsp; Loot &nbsp;•&nbsp; Build &nbsp;•&nbsp; Survive</div>
+        </main>
+        <footer class="boot-bottom">
+          <div class="boot-tip-row">
+            <span class="boot-tip-label">TIP</span>
+            <span id="boot-tip">Harvest wood first — it builds fastest.</span>
+            <span class="boot-tip-count" id="boot-tip-count">01/08</span>
+          </div>
+          <div class="boot-progress-row">
+            <div class="boot-bar"><div id="boot-bar-fill"></div></div>
+            <div id="boot-percent">0%</div>
+          </div>
+          <div class="boot-status-row">
+            <span id="boot-status">Booting engine…</span>
+            <span class="boot-offline">OFFLINE-READY • PC</span>
+          </div>
+        </footer>
+      </div>
+      <noscript>
+        <div style="position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:#081120;color:#fff;font-family:sans-serif;padding:24px;text-align:center">
+          Dropfall needs JavaScript to run. Enable it in your browser and reload.
+        </div>
+      </noscript>
+    </div>
+  </body>
+</html>
