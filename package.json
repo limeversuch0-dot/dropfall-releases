@@ -1,0 +1,24 @@
+{
+  "name": "dropfall",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dropfall - an original PC island battle game. Drop, loot, build and survive against bots. Offline-ready website.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "tsc --noEmit && vite build && node scripts/build-sw.mjs",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --host 0.0.0.0 --port 4174",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/three": "0.188.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}

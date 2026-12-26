@@ -1,0 +1,194 @@
+{
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "Kenney (www.kenney.nl)",
+  "source": "https://github.com/shorepine/kenney.git",
+  "note": "All models are Kenney CC0 assets. No Epic/Fortnite content is used.",
+  "characters": [
+    "vendor/kenney/blocky-characters/character-a.glb",
+    "vendor/kenney/blocky-characters/character-b.glb",
+    "vendor/kenney/blocky-characters/character-c.glb",
+    "vendor/kenney/blocky-characters/character-d.glb",
+    "vendor/kenney/blocky-characters/character-e.glb",
+    "vendor/kenney/blocky-characters/character-f.glb",
+    "vendor/kenney/blocky-characters/character-g.glb",
+    "vendor/kenney/blocky-characters/character-h.glb",
+    "vendor/kenney/blocky-characters/character-i.glb",
+    "vendor/kenney/blocky-characters/character-j.glb",
+    "vendor/kenney/blocky-characters/character-k.glb",
+    "vendor/kenney/blocky-characters/character-l.glb",
+    "vendor/kenney/blocky-characters/character-m.glb",
+    "vendor/kenney/blocky-characters/character-n.glb",
+    "vendor/kenney/blocky-characters/character-o.glb",
+    "vendor/kenney/blocky-characters/character-p.glb",
+    "vendor/kenney/blocky-characters/character-q.glb",
+    "vendor/kenney/blocky-characters/character-r.glb",
+    "vendor/kenney/mini-arena/character-soldier.glb"
+  ],
+  "trees": [
+    "vendor/kenney/nature/tree_default.glb",
+    "vendor/kenney/nature/tree_default_dark.glb",
+    "vendor/kenney/nature/tree_detailed.glb",
+    "vendor/kenney/nature/tree_detailed_dark.glb",
+    "vendor/kenney/nature/tree_pineTallA.glb",
+    "vendor/kenney/nature/tree_pineTallB.glb",
+    "vendor/kenney/nature/tree_pineRoundA.glb",
+    "vendor/kenney/nature/tree_cone.glb",
+    "vendor/kenney/nature/tree_oak.glb",
+    "vendor/kenney/nature/tree_fat.glb",
+    "vendor/kenney/nature/tree_blocks.glb",
+    "vendor/kenney/nature/tree_palm.glb",
+    "vendor/kenney/nature/tree_plateau.glb",
+    "vendor/kenney/nature/tree_small.glb",
+    "vendor/kenney/nature/tree_tall.glb",
+    "vendor/kenney/nature/tree_thin.glb",
+    "vendor/kenney/survival/tree-autumn.glb",
+    "vendor/kenney/survival/tree-tall.glb"
+  ],
+  "rocks": [
+    "vendor/kenney/nature/rock_largeA.glb",
+    "vendor/kenney/nature/rock_largeB.glb",
+    "vendor/kenney/nature/rock_largeC.glb",
+    "vendor/kenney/nature/rock_largeD.glb",
+    "vendor/kenney/nature/rock_largeE.glb",
+    "vendor/kenney/nature/rock_largeF.glb",
+    "vendor/kenney/nature/rock_tallA.glb",
+    "vendor/kenney/nature/rock_tallB.glb",
+    "vendor/kenney/nature/rock_tallC.glb",
+    "vendor/kenney/nature/rock_tallD.glb",
+    "vendor/kenney/nature/rock_smallA.glb",
+    "vendor/kenney/nature/rock_smallB.glb",
+    "vendor/kenney/nature/rock_smallC.glb",
+    "vendor/kenney/nature/cliff_rock.glb",
+    "vendor/kenney/nature/cliff_block_rock.glb",
+    "vendor/kenney/nature/cliff_large_rock.glb"
+  ],
+  "bushes": [
+    "vendor/kenney/nature/plant_bush.glb",
+    "vendor/kenney/nature/plant_bushLarge.glb",
+    "vendor/kenney/nature/plant_bushDetailed.glb",
+    "vendor/kenney/nature/plant_bushSmall.glb",
+    "vendor/kenney/nature/plant_bushTriangle.glb",
+    "vendor/kenney/nature/grass.glb",
+    "vendor/kenney/nature/grass_large.glb",
+    "vendor/kenney/nature/grass_leafs.glb",
+    "vendor/kenney/nature/flower_redA.glb",
+    "vendor/kenney/nature/flower_yellowA.glb",
+    "vendor/kenney/nature/flower_purpleA.glb"
+  ],
+  "props": [
+    "vendor/kenney/survival/barrel.glb",
+    "vendor/kenney/survival/barrel-open.glb",
+    "vendor/kenney/survival/campfire-pit.glb",
+    "vendor/kenney/survival/campfire-stand.glb",
+    "vendor/kenney/survival/resource-wood.glb",
+    "vendor/kenney/survival/resource-stone.glb",
+    "vendor/kenney/survival/resource-stone-large.glb",
+    "vendor/kenney/survival/resource-planks.glb",
+    "vendor/kenney/survival/metal-panel.glb",
+    "vendor/kenney/survival/structure-metal-wall.glb",
+    "vendor/kenney/nature/tent_detailedClosed.glb",
+    "vendor/kenney/nature/tent_smallClosed.glb",
+    "vendor/kenney/nature/log_stack.glb",
+    "vendor/kenney/nature/log.glb",
+    "vendor/kenney/nature/sign.glb",
+    "vendor/kenney/nature/bridge_stone.glb",
+    "vendor/kenney/mini-arena/column.glb",
+    "vendor/kenney/mini-arena/statue.glb",
+    "vendor/kenney/mini-arena/banner.glb",
+    "vendor/kenney/mini-arena/weapon-rack.glb",
+    "vendor/kenney/mini-arena/trophy.glb"
+  ],
+  "buildings": [
+    "vendor/kenney/city-suburban/building-type-a.glb",
+    "vendor/kenney/city-suburban/building-type-b.glb",
+    "vendor/kenney/city-suburban/building-type-c.glb",
+    "vendor/kenney/city-suburban/building-type-d.glb",
+    "vendor/kenney/city-suburban/building-type-e.glb",
+    "vendor/kenney/city-suburban/building-type-f.glb",
+    "vendor/kenney/city-suburban/building-type-g.glb",
+    "vendor/kenney/city-suburban/building-type-h.glb",
+    "vendor/kenney/city-suburban/building-type-i.glb",
+    "vendor/kenney/city-suburban/building-type-j.glb",
+    "vendor/kenney/city-suburban/building-type-k.glb",
+    "vendor/kenney/city-suburban/building-type-l.glb",
+    "vendor/kenney/city-suburban/building-type-m.glb",
+    "vendor/kenney/city-suburban/building-type-n.glb",
+    "vendor/kenney/city-suburban/building-type-o.glb",
+    "vendor/kenney/city-suburban/building-type-p.glb",
+    "vendor/kenney/city-suburban/building-type-q.glb",
+    "vendor/kenney/city-suburban/building-type-r.glb",
+    "vendor/kenney/city-suburban/building-type-s.glb",
+    "vendor/kenney/city-suburban/building-type-t.glb"
+  ],
+  "chests": [
+    "vendor/kenney/survival/chest.glb",
+    "vendor/kenney/survival/box.glb",
+    "vendor/kenney/blaster/crate-medium.glb"
+  ],
+  "crates": [
+    "vendor/kenney/survival/box.glb",
+    "vendor/kenney/survival/box-large.glb",
+    "vendor/kenney/survival/box-open.glb",
+    "vendor/kenney/blaster/crate-small.glb",
+    "vendor/kenney/blaster/crate-wide.glb"
+  ],
+  "weapons": {
+    "pickaxe": "vendor/kenney/survival/tool-pickaxe.glb",
+    "pistol": "vendor/kenney/weapon/pistol.glb",
+    "smg": "vendor/kenney/weapon/uzi.glb",
+    "rifle": "vendor/kenney/weapon/machinegun.glb",
+    "shotgun": "vendor/kenney/weapon/shotgun.glb",
+    "sniper": "vendor/kenney/weapon/sniper.glb",
+    "rocket": "vendor/kenney/weapon/rocketlauncher.glb"
+  },
+  "weaponAlternatives": {
+    "pistol": [
+      "vendor/kenney/weapon/pistolSilencer.glb"
+    ],
+    "smg": [
+      "vendor/kenney/weapon/uziLong.glb",
+      "vendor/kenney/weapon/uzi.glb"
+    ],
+    "rifle": [
+      "vendor/kenney/weapon/machinegun.glb",
+      "vendor/kenney/blaster/blaster-c.glb"
+    ],
+    "shotgun": [
+      "vendor/kenney/weapon/shotgunShort.glb"
+    ],
+    "sniper": [
+      "vendor/kenney/weapon/sniperSand.glb"
+    ],
+    "rocket": [
+      "vendor/kenney/weapon/rocketlauncherModern.glb"
+    ],
+    "pickaxe": [
+      "vendor/kenney/survival/tool-pickaxe-upgraded.glb"
+    ],
+    "blaster": [
+      "vendor/kenney/blaster/blaster-a.glb",
+      "vendor/kenney/blaster/blaster-b.glb",
+      "vendor/kenney/blaster/blaster-c.glb",
+      "vendor/kenney/blaster/blaster-d.glb",
+      "vendor/kenney/blaster/blaster-e.glb",
+      "vendor/kenney/blaster/blaster-f.glb",
+      "vendor/kenney/blaster/blaster-g.glb",
+      "vendor/kenney/blaster/blaster-h.glb",
+      "vendor/kenney/blaster/blaster-i.glb",
+      "vendor/kenney/blaster/blaster-j.glb",
+      "vendor/kenney/blaster/blaster-k.glb",
+      "vendor/kenney/blaster/blaster-l.glb",
+      "vendor/kenney/blaster/blaster-m.glb",
+      "vendor/kenney/blaster/blaster-n.glb",
+      "vendor/kenney/blaster/blaster-o.glb",
+      "vendor/kenney/blaster/blaster-p.glb",
+      "vendor/kenney/blaster/blaster-q.glb",
+      "vendor/kenney/blaster/blaster-r.glb"
+    ],
+    "melee": [
+      "vendor/kenney/weapon/knife_sharp.glb",
+      "vendor/kenney/mini-arena/weapon-sword.glb"
+    ]
+  }
+}
